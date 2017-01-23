@@ -10,7 +10,6 @@ Then:
 
 
 ```php
-
 Cart::setTax($rowId, 10);
 ```
 

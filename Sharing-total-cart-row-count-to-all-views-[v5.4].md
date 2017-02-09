@@ -6,7 +6,7 @@ I found out the easiest way I could accomplish this behavior was to use a [View 
 
 I created a ```ComposerServiceProvider``` in my \App\Providers directory, which I took straight from the Laravel Docs. Then I just added a call to the ```Cart``` Facade and counted the collection returned from ```Cart::content()```, like so.
 
-```
+```php
 <?php
 
 namespace App\Providers;

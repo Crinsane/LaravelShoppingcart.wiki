@@ -35,3 +35,5 @@ class ComposerServiceProvider extends ServiceProvider
 This provided the ```{{ $cart_qty }}``` variable to every view (specifically my main blade template layout) so I don't have to include the count in every created view from each controller. Win!
 
 ![Menu with cart icon and count](http://i.imgur.com/M3iSW6F.png)
+
+You may need to add ComposerServiceProvider to providers in `config/app.php`

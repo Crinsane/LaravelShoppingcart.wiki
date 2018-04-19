@@ -1,1 +1,1 @@
-Welcome to the LaravelShoppingcart wiki!
+Welcome to the LaravelShoppingcart wiki!=)

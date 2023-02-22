@@ -8,4 +8,4 @@ The following forks only provide compatibility to newer releases of Laravel/Illu
 # Extended
 The following forks are based on this repository but do not have to be compatible to this documentation including changed namespaces or even new features.
 * https://github.com/bumbummen99/LaravelShoppingcart
-* https://github.com/MichaelBelgium/LaravelShoppingcart (100% + adds `addCost`, `getCost`)
+* https://github.com/MichaelBelgium/LaravelShoppingcart ([click to see differences](https://github.com/MichaelBelgium/LaravelShoppingcart#difference-between-crinsanelaravelshoppingcart))
